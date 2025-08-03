@@ -1,0 +1,44 @@
+
+{
+  "sets": [
+    {
+      "name": "Unit 3",
+      "s_file": "lead-data/u3/u3-s.tsv",
+      "t_file": "lead-data/u3/u3-t.tsv",
+      "g_file": "lead-data/u3/u3-g.tsv"
+    },
+    {
+      "name": "Unit 4",
+      "s_file": "lead-data/u4/u4-s.tsv",
+      "t_file": "lead-data/u4/u4-t.tsv",
+      "g_file": "lead-data/u4/u4-g.tsv"
+    },
+    {
+      "name": "Unit 5",
+      "s_file": "lead-data/u5/u5-s.tsv",
+      "t_file": "lead-data/u5/u5-t.tsv",
+      "g_file": "lead-data/u5/u5-g.tsv"
+    },
+    {
+      "name": "Unit 6",
+      "s_file": "lead-data/u6/u6-s.tsv",
+      "t_file": "lead-data/u6/u6-t.tsv",
+      "g_file": "lead-data/u6/u6-g.tsv"
+    },
+    {
+      "name": "Unit 7",
+      "s_file": "lead-data/u7/u7-s.tsv",
+      "t_file": "lead-data/u7/u7-t.tsv",
+      "g_file": "lead-data/u7/u7-g.tsv"
+    },
+    {
+      "name": "Unit 8",
+      "s_file": "lead-data/u8/u8-s.tsv",
+      "t_file": "lead-data/u8/u8-t.tsv",
+      "g_file": "lead-data/u8/u8-g.tsv"
+    }
+  ],
+  "single_files": [
+    "txbook-data3/ei3_tb_1-4sentence.tsv"
+  ]
+}
